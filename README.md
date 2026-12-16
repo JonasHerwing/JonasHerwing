@@ -1,4 +1,11 @@
-## Hi there 👋
+## Jonas Herwing
+
+Master's student in bioinformatics at the University of Tübingen.
+I work on machine learning and reproducible data pipelines for biological data.
+
+**Currently:** master's thesis (code not public yet)
+
+**Tools:** Python, Nextflow, scikit-learn, RDKit
 
 <!--
 **JonasHerwing/JonasHerwing** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
